@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Copyright Free Tool</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: #020617;
+    padding: 25px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+    box-shadow: 0 0 25px rgba(0,255,255,0.2);
+}
+
+h1 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #22d3ee;
+}
+
+p {
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+.upload-box {
+    border: 2px dashed #22d3ee;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+}
+
+.upload-box input {
+    display: none;
+}
+
+.upload-btn {
+    background: #22d3ee;
+    color: #020617;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.progress {
+    background: #1e293b;
+    height: 8px;
+    border-radius: 5px;
+    margin: 15px 0;
+    overflow: hidden;
+}
+
+.progress-bar {
+    width: 60%;
+    height: 100%;
+    background: #22d3ee;
+}
+
+.result {
+    margin-top: 15px;
+    color: #4ade80;
+    font-size: 14px;
+}
+
+.footer {
+    margin-top: 15px;
+    font-size: 11px;
+    opacity: 0.6;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Copyright Free Tool</h1>
+    <p>Upload any YouTube video & make it copyright free</p>
+
+    <div class="upload-box">
+        <label class="upload-btn">
+            Upload Video
+            <input type="file">
+        </label>
+    </div>
+
+    <div class="progress">
+        <div class="progress-bar"></div>
+    </div>
+
+    <div class="result">
+        ✔ Video Successfully Converted to Copyright Free
+    </div>
+
+    <div class="footer">
+        Demo Interface • No Real Processing
+    </div>
+</div>
+
+</body>
+</html>
